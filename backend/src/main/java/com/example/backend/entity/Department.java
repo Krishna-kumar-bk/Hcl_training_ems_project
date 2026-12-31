@@ -8,7 +8,8 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 
 @Entity
-public class Department {
+public class
+Department {
         @Id
         @GeneratedValue(strategy=GenerationType.IDENTITY)
         private long departmentId;
