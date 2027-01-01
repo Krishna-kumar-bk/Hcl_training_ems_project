@@ -49,7 +49,7 @@ function Login() {
 
         <div className="login-brand">
           <div className="login-logo">EMS</div>
-          <h2>Employee Management Systems</h2>
+          <h2>Employee Management System</h2>
           <p>Sign in with your administrator or employee account.</p>
         </div>
 
