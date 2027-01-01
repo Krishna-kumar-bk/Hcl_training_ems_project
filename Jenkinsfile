@@ -17,7 +17,7 @@ pipeline {
 
         stage('Replace Running Containers') {
             steps {
-                sh 'docker compose up -d --force-recreate backend frontend'
+                sh 'docker-compose up -d --force-recreate backend frontend'
             }
         }
 
