@@ -10,20 +10,20 @@ pipeline {
 
         stage('Build Docker Images') {
             steps {
-                bat 'docker build --pull=false -t krishnakumarbk/ems-backend:latest ./backend'
-                bat 'docker build --pull=false -t krishnakumarbk/ems-frontend:latest ./frontend'
+                sh 'docker build --pull=false -t krishnakumarbk/ems-backend:latest ./backend'
+                sh 'docker build --pull=false -t krishnakumarbk/ems-frontend:latest ./frontend'
             }
         }
 
         stage('Replace Running Containers') {
             steps {
-                bat 'docker compose up -d --force-recreate backend frontend'
+                sh 'docker compose up -d --force-recreate backend frontend'
             }
         }
 
         stage('Clean Old Images') {
             steps {
-                bat 'docker image prune -f'
+                sh 'docker image prune -f'
             }
         }
     }
